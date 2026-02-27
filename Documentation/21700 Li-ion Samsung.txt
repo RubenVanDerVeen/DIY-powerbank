@@ -1,0 +1,24 @@
+21700 Li-ion Samsung
+3,7V 5000 mAh
+18,5 Wh
+
+- 4S1P
+  4 batterijen
+  14.4V
+  5000 mAh
+  111 Wh
+  max output:	5A
+		72W
+
+- 4S2P
+  8 batterijen
+  14.4V
+  10000 mAh
+  148 Wh
+
+- 4S3P
+  12 batterijen
+  14.4V
+  15000 mAh
+  222 Wh
+  
